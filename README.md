@@ -1,3 +1,10 @@
+[![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
+[![edge-tts](https://img.shields.io/badge/edge--tts-6.1.9-green?logo=microsoftedge&logoColor=white)](https://github.com/rany2/edge-tts)
+[![pygame](https://img.shields.io/badge/pygame-2.5.2-red?logo=python&logoColor=white)](https://www.pygame.org/)
+[![pyperclip](https://img.shields.io/badge/pyperclip-1.8.2-orange?logo=python&logoColor=white)](https://github.com/asweigart/pyperclip)
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)](https://github.com/)
+
 # 🎙️ Obsidian Voice Reader – Озвучка буфера обмена с edge-tts
 
 Автоматическая озвучка текста из буфера обмена с поддержкой разметки Obsidian, чисткой от эмодзи и ссылок.  
